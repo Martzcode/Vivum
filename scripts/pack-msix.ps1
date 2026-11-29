@@ -105,8 +105,9 @@ try {
   foreach ($a in $requiredAssets) {
     Copy-Item (Join-Path $AssetsDir $a) (Join-Path $stage "Assets")
   }
-  # Variantes "unplated" : evitent la plaque coloree (accent Windows) derriere le logo dans la barre des taches.
-  Get-ChildItem (Join-Path $AssetsDir "Square44x44Logo.targetsize-*_altform-unplated.png") -ErrorAction SilentlyContinue |
+  # Variantes targetsize (avec et sans "unplated") : logos opaques sur fond blanc, pour qu'aucune
+  # plaque coloree (accent Windows) ne soit visible derriere le logo dans la barre des taches.
+  Get-ChildItem (Join-Path $AssetsDir "Square44x44Logo.targetsize-*.png") -ErrorAction SilentlyContinue |
     Copy-Item -Destination (Join-Path $stage "Assets")
 
   function Escape-Xml([string]$s) { return [System.Security.SecurityElement]::Escape($s) }
@@ -140,7 +141,7 @@ try {
   </Capabilities>
   <Applications>
     <Application Id="App" Executable="$ExecutableName" EntryPoint="Windows.FullTrustApplication">
-      <uap:VisualElements DisplayName="$xDisplay" Description="$xDesc" BackgroundColor="transparent" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" />
+      <uap:VisualElements DisplayName="$xDisplay" Description="$xDesc" BackgroundColor="#FFFFFF" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" />
     </Application>
   </Applications>
 </Package>

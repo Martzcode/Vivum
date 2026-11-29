@@ -112,11 +112,13 @@ for (const book of ALL_BOOKS) {
 /**
  * Nettoie le texte d'un verset. Dans la KJV, les mots ajoutés par les
  * traducteurs (italiques à l'impression) sont entre crochets : on retire
- * les crochets et on garde les mots.
+ * les crochets et on garde les mots. Les chevrons ‹ › (paroles rapportées)
+ * sont retirés de la même façon. Les autres versions sont nettoyées par
+ * scripts/clean-bibles.js.
  */
 function cleanText(text, versionKey) {
   if (versionKey !== 'kjv') return text;
-  return text.replace(/[[]]/g, '').replace(/ {2,}/g, ' ').trim();
+  return text.replace(/[\[\]‹›]/g, '').replace(/ {2,}/g, ' ').trim();
 }
 
 function processData(verses, versionKey) {
