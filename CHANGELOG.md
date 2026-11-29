@@ -14,6 +14,10 @@ Le format est basé sur [Keep a Changelog](https://keepachangelog.com/).
 - Icône de corbeille à droite de « Récemment lus » sur l'accueil : elle vide uniquement la liste, sans toucher à la position de lecture ni aux plans
 - Libellés `plans.*` dans les locales fr, en, es et de ; la progression est stockée localement (`PRIVACY.md` mis à jour)
 
+### Fixed
+- **Textes bibliques nettoyés** (`npm run` non requis : `node scripts/clean-bibles.js`, idempotent, `--check` pour vérifier) : chevrons `‹ ›` retirés de la KJV ; marqueurs de numérotation (`32:1`, `1b`, `{}`) retirés du Luther 1912 ; renvois `(H13-1)`/`(G19-40)` et accolades retirés de la RV 1909 ; balises `<title>` retirées du malgache ; parenthèses ouvrantes et espaces insécables corrigés dans la Louis Segond 1910
+- Malgache : Malachie 4 existe désormais (les versets 3:19-24 sont reportés en 4:1-6, comme dans les autres versions)
+
 ## [2026.11.02]
 
 ### Fixed
