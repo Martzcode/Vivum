@@ -31,19 +31,19 @@ export interface Favorite {
   tags?: string[];
 }
 
-export type BibleVersion = 'ls1910' | 'kjv' | 'rv1909' | 'luther1912' | 'mg1865';
+export type BibleVersion = 'ls1910' | 'kjv' | 'rv1909' | 'luther1912' | 'baiboly-mg';
 export type SupportedLocale = 'fr' | 'en' | 'es' | 'de' | 'mg';
 
 export const SUPPORTED_LOCALES: SupportedLocale[] = ['fr', 'en', 'es', 'de', 'mg'];
 
-export const BIBLE_VERSIONS: BibleVersion[] = ['ls1910', 'kjv', 'rv1909', 'luther1912', 'mg1865'];
+export const BIBLE_VERSIONS: BibleVersion[] = ['ls1910', 'kjv', 'rv1909', 'luther1912', 'baiboly-mg'];
 
 export const VERSION_MAP: Record<SupportedLocale, BibleVersion> = {
   fr: 'ls1910',
   en: 'kjv',
   es: 'rv1909',
   de: 'luther1912',
-  mg: 'mg1865',
+  mg: 'baiboly-mg',
 };
 
 /** Libellé lisible d'une version, indépendant de la langue de l'interface. */
@@ -52,7 +52,7 @@ export const VERSION_LABELS: Record<BibleVersion, string> = {
   kjv: 'KJV',
   rv1909: 'RV 1909',
   luther1912: 'Luther 1912',
-  mg1865: 'MG 1865',
+  'baiboly-mg': 'MG 1865',
 };
 
 /**
@@ -110,6 +110,8 @@ export function isHighlightColor(value: unknown): value is HighlightColor {
 /** Convertit une valeur stockée (version ou ancienne locale) en version connue. */
 export function toBibleVersion(value: unknown): BibleVersion | null {
   if (typeof value !== 'string') return null;
+  // Ancien identifiant de la version malagasy (données déjà enregistrées).
+  if (value === 'mg1865') return 'baiboly-mg';
   if (BIBLE_VERSIONS.includes(value as BibleVersion)) return value as BibleVersion;
   if (SUPPORTED_LOCALES.includes(value as SupportedLocale)) {
     return VERSION_MAP[value as SupportedLocale];

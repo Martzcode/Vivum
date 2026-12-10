@@ -44,11 +44,6 @@ const CLEANERS = {
 
   ls1910: (t) => squeeze(t.replace(/ /g, ' ')),
 
-  // Balises <title> de l'import USFM ; les versets vides (U+200B) sont conservés.
-  mg1865: (t) => {
-    const cleaned = squeeze(t.replace(/<\/?title\b[^>]*>/g, ' '));
-    return cleaned === '' ? t : cleaned;
-  },
 };
 
 let changed = 0;
@@ -96,31 +91,7 @@ for (const version of Object.keys(CLEANERS)) {
   }
 }
 
-// Malachie : la Bible malgache n'a que 3 chapitres (3:19-24 = 4:1-6 ailleurs).
-const mal3 = path.join(ROOT, 'mg1865', 'malachi', '3.json');
-const mal4 = path.join(ROOT, 'mg1865', 'malachi', '4.json');
-if (!fs.existsSync(mal4)) {
-  const doc = readChapter(mal3);
-  const tail = doc.data.verses.filter((v) => v.verse >= 19);
-  if (tail.length === 6) {
-    const head = doc.data.verses.filter((v) => v.verse < 19);
-    const second = {
-      ...doc,
-      data: {
-        ...doc.data,
-        chapter: 4,
-        verses: tail.map((v) => ({ ...v, verse: v.verse - 18 })),
-      },
-    };
-    changed++;
-    pending.push('mg1865/malachi/4.json (nouveau)');
-    if (!CHECK) {
-      fs.writeFileSync(mal4, serialize(second), 'utf8');
-      doc.data.verses = head;
-      save(mal3, doc);
-    }
-  }
-}
+// La Bible malagasy (baiboly-mg) est fournie par le sous-module vendor/baiboly.
 
 console.log(
   `${CHECK ? 'À corriger' : 'Corrigé'} : ${changed} fichier(s)` +

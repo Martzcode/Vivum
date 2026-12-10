@@ -1,0 +1,3 @@
+[submodule "vendor/baiboly"]
+	path = vendor/baiboly
+	url = https://github.com/Martzcode/Baiboly.git

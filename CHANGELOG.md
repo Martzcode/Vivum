@@ -5,6 +5,9 @@ Le format est basé sur [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Changed
+- La Bible malagasy (`baiboly-mg`, ex-`mg1865`) provient du sous-module `vendor/baiboly` (dépôt Baiboly), copié dans `/bibles/baiboly-mg` au build ; Dependabot met le sous-module à jour chaque jour et la PR est fusionnée automatiquement si la CI passe
+
 ### Added
 - **Plans de lecture** (page `/plans`, lien « Plans » dans la barre de titre) : 7 plans, dont 6 prédéfinis (Bible en 1 an, Ancien et Nouveau Testament en 1 an, Nouveau Testament en 90 jours, Évangiles en 30 jours, épîtres en 40 jours, Psaumes et Proverbes en 31 jours) et un plan personnalisé (un livre réparti sur le nombre de jours choisi)
 - Mode « rattrapage » : pas de calendrier ni de retard, le jour courant est le premier jour non terminé
