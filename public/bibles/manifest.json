@@ -487,7 +487,7 @@
         "en": "Mark",
         "es": "Marcos",
         "de": "Markus",
-        "mg": "Marc"
+        "mg": "Marka"
       },
       "testament": "nt",
       "chapters": 16
@@ -523,7 +523,7 @@
         "en": "Acts",
         "es": "Hechos",
         "de": "Apostelgeschichte",
-        "mg": "Asa"
+        "mg": "Asan'ny Apostoly"
       },
       "testament": "nt",
       "chapters": 28
@@ -619,7 +619,7 @@
         "en": "1 Thessalonians",
         "es": "1 Tesalonicenses",
         "de": "1. Thessalonicher",
-        "mg": "1 Thesalonianina"
+        "mg": "1 Tesalonianina"
       },
       "testament": "nt",
       "chapters": 5
@@ -631,7 +631,7 @@
         "en": "2 Thessalonians",
         "es": "2 Tesalonicenses",
         "de": "2. Thessalonicher",
-        "mg": "2 Thesalonianina"
+        "mg": "2 Tesalonianina"
       },
       "testament": "nt",
       "chapters": 3
@@ -667,7 +667,7 @@
         "en": "Titus",
         "es": "Tito",
         "de": "Titus",
-        "mg": "Tito"
+        "mg": "Titosy"
       },
       "testament": "nt",
       "chapters": 3
