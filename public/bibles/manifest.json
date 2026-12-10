@@ -7,7 +7,7 @@
         "en": "Genesis",
         "es": "Génesis",
         "de": "1. Mose",
-        "mg": "Genesis"
+        "mg": "Genesisy"
       },
       "testament": "ot",
       "chapters": 50
@@ -19,7 +19,7 @@
         "en": "Exodus",
         "es": "Éxodo",
         "de": "2. Mose",
-        "mg": "Eksoda"
+        "mg": "Eksodosy"
       },
       "testament": "ot",
       "chapters": 40
@@ -31,7 +31,7 @@
         "en": "Leviticus",
         "es": "Levítico",
         "de": "3. Mose",
-        "mg": "Levitika"
+        "mg": "Levitikosy"
       },
       "testament": "ot",
       "chapters": 27
@@ -43,7 +43,7 @@
         "en": "Numbers",
         "es": "Números",
         "de": "4. Mose",
-        "mg": "Nomina"
+        "mg": "Nomery"
       },
       "testament": "ot",
       "chapters": 36
@@ -79,7 +79,7 @@
         "en": "Judges",
         "es": "Jueces",
         "de": "Richter",
-        "mg": "Mpanjaka"
+        "mg": "Mpitsara"
       },
       "testament": "ot",
       "chapters": 21
@@ -103,7 +103,7 @@
         "en": "1 Samuel",
         "es": "1 Samuel",
         "de": "1. Samuel",
-        "mg": "1 Samuel"
+        "mg": "1 Samoela"
       },
       "testament": "ot",
       "chapters": 31
@@ -115,7 +115,7 @@
         "en": "2 Samuel",
         "es": "2 Samuel",
         "de": "2. Samuel",
-        "mg": "2 Samuel"
+        "mg": "2 Samoela"
       },
       "testament": "ot",
       "chapters": 24
@@ -199,7 +199,7 @@
         "en": "Esther",
         "es": "Ester",
         "de": "Esther",
-        "mg": "Ester"
+        "mg": "Estera"
       },
       "testament": "ot",
       "chapters": 10
@@ -211,7 +211,7 @@
         "en": "Job",
         "es": "Job",
         "de": "Hiob",
-        "mg": "Job"
+        "mg": "Joba"
       },
       "testament": "ot",
       "chapters": 42
@@ -223,7 +223,7 @@
         "en": "Psalms",
         "es": "Salmos",
         "de": "Psalmen",
-        "mg": "Dontoam-baratra"
+        "mg": "Salamo"
       },
       "testament": "ot",
       "chapters": 150
@@ -247,7 +247,7 @@
         "en": "Ecclesiastes",
         "es": "Eclesiastés",
         "de": "Prediger",
-        "mg": "Mpanao amin-kevitra"
+        "mg": "Mpitoriteny"
       },
       "testament": "ot",
       "chapters": 12
@@ -259,7 +259,7 @@
         "en": "Song of Solomon",
         "es": "Cantar",
         "de": "Hohelied",
-        "mg": "Tonon-kira"
+        "mg": "Tonon-kiran'i Solomona"
       },
       "testament": "ot",
       "chapters": 8
@@ -271,7 +271,7 @@
         "en": "Isaiah",
         "es": "Isaías",
         "de": "Jesaja",
-        "mg": "Esaia"
+        "mg": "Isaia"
       },
       "testament": "ot",
       "chapters": 66
@@ -295,7 +295,7 @@
         "en": "Lamentations",
         "es": "Lamentaciones",
         "de": "Klagelieder",
-        "mg": "Feno fisosotena"
+        "mg": "Fitomaniana"
       },
       "testament": "ot",
       "chapters": 5
@@ -307,7 +307,7 @@
         "en": "Ezekiel",
         "es": "Ezequiel",
         "de": "Hesekiel",
-        "mg": "Ezekiel"
+        "mg": "Ezekiela"
       },
       "testament": "ot",
       "chapters": 48
@@ -319,7 +319,7 @@
         "en": "Daniel",
         "es": "Daniel",
         "de": "Daniel",
-        "mg": "Daniel"
+        "mg": "Daniela"
       },
       "testament": "ot",
       "chapters": 12
@@ -331,7 +331,7 @@
         "en": "Hosea",
         "es": "Oseas",
         "de": "Hosea",
-        "mg": "Osea"
+        "mg": "Hosea"
       },
       "testament": "ot",
       "chapters": 14
@@ -343,7 +343,7 @@
         "en": "Joel",
         "es": "Joel",
         "de": "Joel",
-        "mg": "Joely"
+        "mg": "Joela"
       },
       "testament": "ot",
       "chapters": 3
@@ -355,7 +355,7 @@
         "en": "Amos",
         "es": "Amós",
         "de": "Amos",
-        "mg": "Amosy"
+        "mg": "Amosa"
       },
       "testament": "ot",
       "chapters": 9
@@ -403,7 +403,7 @@
         "en": "Nahum",
         "es": "Nahúm",
         "de": "Nahum",
-        "mg": "Nahum"
+        "mg": "Nahoma"
       },
       "testament": "ot",
       "chapters": 3
@@ -427,7 +427,7 @@
         "en": "Zephaniah",
         "es": "Sofonías",
         "de": "Zefanja",
-        "mg": "Sofonia"
+        "mg": "Zefania"
       },
       "testament": "ot",
       "chapters": 3
@@ -439,7 +439,7 @@
         "en": "Haggai",
         "es": "Ageo",
         "de": "Haggai",
-        "mg": "Hagai"
+        "mg": "Hagay"
       },
       "testament": "ot",
       "chapters": 2
@@ -475,7 +475,7 @@
         "en": "Matthew",
         "es": "Mateo",
         "de": "Matthäus",
-        "mg": "Matiasy"
+        "mg": "Matio"
       },
       "testament": "nt",
       "chapters": 28
@@ -499,7 +499,7 @@
         "en": "Luke",
         "es": "Lucas",
         "de": "Lukas",
-        "mg": "Loaka"
+        "mg": "Lioka"
       },
       "testament": "nt",
       "chapters": 24
