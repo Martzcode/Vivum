@@ -1,0 +1,40 @@
+name: Auto-merge Baiboly
+
+# Active la fusion automatique des PR Dependabot qui ne touchent que le
+# sous-module vendor/baiboly. GitHub fusionne dès que les contrôles requis
+# de la branche main (build-windows, build-linux, build-macos) sont verts.
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  enable-auto-merge:
+    runs-on: ubuntu-latest
+    if: github.actor == 'dependabot[bot]'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Vérifier que seul vendor/baiboly change
+        id: scope
+        run: |
+          FILES=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")
+          echo "$FILES"
+          if [ "$FILES" = "vendor/baiboly" ]; then
+            echo "only=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "only=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Activer la fusion automatique
+        if: steps.scope.outputs.only == 'true'
+        run: gh pr merge --auto --squash "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

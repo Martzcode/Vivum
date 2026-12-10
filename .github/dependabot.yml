@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # Met à jour le sous-module vendor/baiboly (Bible malagasy) dès que le dépôt Baiboly change.
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: daily
+    commit-message:
+      prefix: "chore(baiboly)"
+    labels:
+      - baiboly
